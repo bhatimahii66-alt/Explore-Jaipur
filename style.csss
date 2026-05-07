@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Jaipur - The Pink City</title>
+    <style>
+        /* Base Colors & Setup */
+        :root {
+            --jaipur-red: #c01a22;
+            --jaipur-gold: #8d4a2a;
+            --bg-cream: #fff5eb;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-cream);
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('hawa-mahal-bg.jpg'); /* Your background image */
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: flex-start;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero-title {
+            color: #ffcc33; /* Golden yellow */
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content {
+            margin-top: auto;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .hero-content h1 { font-size: 36px; margin: 0; }
+        .hero-content p { font-size: 16px; color: #ddd; }
+
+        .btn-plan {
+            background-color: var(--jaipur-red);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            width: fit-content;
+        }
+
+        /* Section Titles */
+        .section-header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .section-header h2 { color: var(--jaipur-gold); font-size: 32px; margin-bottom: 10px; }
+        .section-header p { color: #666; }
+
+        /* Card Layout */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            width: 90%;
+            max-width: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .card img { width: 100%; height: 250px; object-fit: cover; }
+
+        .card-content { padding: 25px; }
+        .card-content h3 { color: var(--jaipur-red); margin-top: 0; }
+        .card-content p { color: #555; line-height: 1.6; margin-bottom: 0; }
+
+        /* Small Info Cards (Tips) */
+        .tip-card {
+            background: white;
+            width: 85%;
+            max-width: 400px;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .tip-card h4 { color: var(--jaipur-gold); margin-top: 0; }
+
+        /* Footer */
+        footer {
+            background-color: #3e2723;
+            color: #d7ccc8;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="hero-title">Explore Jaipur</div>
+        <nav>
+            <a href="#">Places</a>
+            <a href="#">About</a>
+            <a href="#">Tips</a>
+        </nav>
+        <div class="hero-content">
+            <h1>Discover the Royal Beauty of Jaipur</h1>
+            <p>Jaipur, the Pink City, is famous for its forts, palaces, lakes, and royal heritage.</p>
+            <button class="btn-plan">Plan Your Visit</button>
+        </div>
+    </section>
+
+    <div class="section-header">
+        <h2>Top Tourist Places in Jaipur</h2>
+        <p>Real Jaipur landmarks with authentic place images.</p>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <img src="hawa-mahal.jpg" alt="Hawa Mahal">
+            <div class="card-content">
+                <h3>Hawa Mahal</h3>
+                <p>One of Jaipur’s most famous monuments, known for its pink sandstone facade and many small windows.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="amber-fort.jpg" alt="Amber Fort">
+            <div class="card-content">
+                <h3>Amber Fort</h3>
+                <p>A grand fort near Jaipur known for its historic architecture, courtyards, and royal design.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="jal-mahal.jpg" alt="Jal Mahal">
+            <div class="card-content">
+                <h3>Jal Mahal</h3>
+                <p>A stunning water palace located in Man Sagar Lake, surrounded by scenic views and hills.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <h2>Travel Tips</h2>
+        <p>Useful tips before you visit Jaipur.</p>
+    </div>
+
+    <div class="container">
+        <div class="tip-card">
+            <h4>Best Time</h4>
+            <p>Visit in cooler months for a better sightseeing experience.</p>
+        </div>
+        <div class="tip-card">
+            <h4>Photography</h4>
+            <p>Early morning and evening are great for taking beautiful palace and fort photos.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Explore Jaipur Tourism Webpage</p>
+        <p>Made with HTML, CSS, and Flexbox</p>
+    </footer>
+
+</body>
+</html>
